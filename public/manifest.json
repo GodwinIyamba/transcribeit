@@ -1,0 +1,34 @@
+{
+    "manifest_version": 3,
+    "name": "TranscribeIt - Free Video Transcriber",
+    "version": "1.0.0",
+    "description": "Free, private, unlimited video transcription directly in your browser.",
+    "permissions": [
+        "sidePanel",
+        "tabCapture",
+        "scripting",
+        "activeTab"
+    ],
+    "side_panel": {
+        "default_path": "index.html"
+    },
+    "action": {
+        "default_title": "Open TranscribeIt",
+        "default_icon": {
+            "16": "icon-16.png",
+            "48": "icon-48.png",
+            "128": "icon-128.png"
+        }
+    },
+    "icons": {
+        "16": "icon-16.png",
+        "48": "icon-48.png",
+        "128": "icon-128.png"
+    },
+    "background": {
+        "service_worker": "service-worker.js"
+    },
+    "content_security_policy": {
+        "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+    }
+}
